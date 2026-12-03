@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --background: #fdfbfc;
-  --ink: #30232a;
-  --body: #42373e;
-  --muted: #61525d;
-  --accent: #8a3153;
-  --accent-dark: #65263d;
-  --tint: #f5e7ee;
-  --line: #eadde4;
-  --footer: #f8f2f5;
+  --background: #f9fbfd;
+  --ink: #202b3d;
+  --body: #384658;
+  --muted: #536176;
+  --accent: #3c5686;
+  --accent-dark: #374966;
+  --tint: #e7edf7;
+  --line: #dbe2ec;
+  --footer: #eef2f7;
   --font: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
