@@ -1,127 +1,124 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio | Anh</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body {
-  font-family: Arial, sans-serif;
-  background: #0f172a;
-  color: #f8fafc;
-  line-height: 1.7;
-}
-nav {
-  padding: 22px 10%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #334155;
-}
-nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; }
-.hero { padding: 110px 10%; }
-.hero p { color: #38bdf8; }
-h1 { font-size: 48px; margin: 15px 0; }
-h2 { margin-bottom: 20px; color: #38bdf8; }
-section { padding: 55px 10%; }
-.card {
-  background: #1e293b;
-  padding: 25px;
-  border-radius: 12px;
-  margin: 15px 0;
-}
-.skills span {
-  display: inline-block;
-  background: #334155;
-  padding: 8px 15px;
-  border-radius: 20px;
-  margin: 5px;
-}
-.btn {
-  display: inline-block;
-  background: #0284c7;
-  color: white;
-  padding: 12px 22px;
-  text-decoration: none;
-  border-radius: 8px;
-  margin-top: 20px;
-}
-footer { text-align: center; padding: 30px; color: #94a3b8; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duc Anh Le at Qualcomm AI Research. Research and publications on language model reasoning, reinforcement learning, and test-time scaling.">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Duc Anh Le | Research</title>
+  <link rel="canonical" href="https://anhld2610.github.io/">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="wordmark" href="#top">Duc Anh Le</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<nav>
-  <strong>ANH | PORTFOLIO</strong>
-  <div>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
+  <main id="main" class="container">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <p class="affiliation">Qualcomm AI Research</p>
+        <h1 id="name">Duc Anh Le</h1>
+        <p class="bio">I study how language models can learn, reason, and adapt after initial training. My research focuses on reinforcement learning, post-training, and test-time scaling, with an emphasis on exploration and computational efficiency.</p>
+        <ul class="profile-links" aria-label="Research profiles">
+          <li><a class="primary-link" href="https://scholar.google.com/citations?user=Z2tZ8roAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://github.com/AnhLD2610">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/le-duc-anh-802645156/">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="portrait" aria-hidden="true">
+        <img src="portrait.jpg" alt="" width="256" height="256">
+      </div>
+    </section>
 
-<div class="hero">
-  <p>HELLO, I'M</p>
-  <h1>Anh D.</h1>
-  <h2>Aspiring Software Developer</h2>
-  <p>Welcome to my personal portfolio. I am passionate
-  about technology, software development and learning
-  new things.</p>
-  <a class="btn" href="#projects">Explore My Work</a>
-</div>
+    <section id="publications" class="publications" aria-labelledby="publication-title">
+      <header class="section-heading">
+        <h2 id="publication-title">Publications</h2>
+        <p class="contribution-note"><span aria-hidden="true">*</span> Equal contribution</p>
+      </header>
 
-<section id="about">
-  <h2>About Me</h2>
-  <div class="card">
-    <p>Hello! I'm Anh, an aspiring developer interested
-    in building useful applications and solving problems
-    through technology.</p>
-    <p>I am continuously improving my technical skills
-    and looking for opportunities to grow professionally.</p>
-  </div>
-</section>
+      <div class="publication-group">
+        <h3 class="group-label">2026</h3>
+        <ul class="paper-list">
+          <li class="paper">
+            <p class="venue">NeurIPS 2026</p>
+            <h4 id="sort">Selective Off-Policy Reference Tuning with Plan Guidance</h4>
+            <p class="authors"><strong>Duc Anh Le</strong><sup>*</sup>, Tien-Phat Nguyen<sup>*</sup>, Thien Huu Nguyen, Linh Ngo Van, Trung Le</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2605.11505" aria-describedby="sort">arXiv</a></p>
+          </li>
+          <li class="paper">
+            <p class="venue journal">Knowledge-Based Systems · Journal</p>
+            <h4 id="discord">Discord: Enhancing knowledge distillation via cross-chain of thought and optimal transport alignment between models with different tokenizers</h4>
+            <p class="authors">Nam Le Hai<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu, Linh Ngo Van</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.knosys.2026.116606" aria-describedby="discord">Journal article</a></p>
+          </li>
+          <li class="paper">
+            <p class="venue">AI for Math Workshop · ICML 2026</p>
+            <h4 id="backtracking">Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling</h4>
+            <p class="authors">Dao Tran<sup>*</sup>, <strong>Duc Anh Le</strong><sup>*</sup>, Tien Ngoc Luu, Quan Pham, Tung Pham, Hung H Bui</p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2605.25143" aria-describedby="backtracking">arXiv</a>
+              <a href="https://openreview.net/forum?id=XiIVpZvJ2L" aria-describedby="backtracking">Workshop paper</a>
+            </p>
+          </li>
+        </ul>
+      </div>
 
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <div class="card skills">
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>JavaScript</span>
-    <span>Python</span>
-    <span>SQL</span>
-    <span>Git & GitHub</span>
-  </div>
-</section>
+      <div class="publication-group">
+        <h3 class="group-label">2025</h3>
+        <ul class="paper-list">
+          <li class="paper">
+            <p class="venue">NAACL 2025</p>
+            <h4 id="discriminative">Enhancing Discriminative Representation in Similar Relation Clusters for Few-Shot Continual Relation Extraction</h4>
+            <p class="authors"><strong>Duc Anh Le</strong><sup>*</sup>, Nam Le Hai<sup>*</sup>, Thanh Xuan Nguyen<sup>*</sup>, Linh Ngo Van, Diep Thi-Ngoc Nguyen, Sang Dinh, Thien Huu Nguyen</p>
+            <p class="paper-links"><a href="https://aclanthology.org/2025.naacl-long.123/" aria-describedby="discriminative">ACL Anthology</a></p>
+          </li>
+          <li class="paper">
+            <p class="venue">AAAI 2025</p>
+            <h4 id="few-shot">Few-Shot, No Problem: Descriptive Continual Relation Extraction</h4>
+            <p class="authors">Nguyen Xuan Thanh<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Quyen Tran<sup>*</sup>, Thanh-Thien Le<sup>*</sup>, Linh Ngo Van, Thien Huu Nguyen</p>
+            <p class="paper-links">
+              <a href="https://doi.org/10.1609/aaai.v39i24.34715" aria-describedby="few-shot">Proceedings</a>
+              <a href="https://arxiv.org/abs/2502.20596" aria-describedby="few-shot">arXiv</a>
+            </p>
+          </li>
+        </ul>
+      </div>
 
-<section id="projects">
-  <h2>My Projects</h2>
-  <div class="card">
-    <h3>Project 01</h3>
-    <p>Add your project description here.</p>
-    <p>Technologies: HTML, CSS, JavaScript</p>
-  </div>
-  <div class="card">
-    <h3>Project 02</h3>
-    <p>Add another project description here.</p>
-    <p>Technologies: Python, SQL</p>
-  </div>
-</section>
+      <div class="publication-group">
+        <h3 class="group-label">Preprints</h3>
+        <ul class="paper-list">
+          <li class="paper">
+            <h4 id="nash">Nash Credit Routing for Optimizing Responses Beyond GRPO</h4>
+            <p class="authors"><strong>Duc Anh Le</strong><sup>*</sup>, Dao Tran<sup>*</sup>, Dinh Phung, Tung Pham</p>
+            <p class="paper-links"><a href="https://openreview.net/forum?id=YwzGGotBWD" aria-describedby="nash">OpenReview</a></p>
+          </li>
+          <li class="paper">
+            <h4 id="cot2align">CoT2Align: Cross-Chain of Thought Distillation via Optimal Transport Alignment for Language Models with Different Tokenizers</h4>
+            <p class="authors"><strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu<sup>*</sup>, Nam Le Hai<sup>*</sup>, Nguyen Thi Ngoc Diep, Linh Ngo Van, Trung Le, Thien Huu Nguyen</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2502.16806" aria-describedby="cot2align">arXiv</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-<section id="contact">
-  <h2>Contact Me</h2>
-  <div class="card">
-    <p>Email: your-email@example.com</p>
-    <p>GitHub: github.com/AnhLD2610</p>
-    <p>LinkedIn: Add your LinkedIn profile</p>
-  </div>
-</section>
-
-<footer>
-  © 2026 Anh D. | Personal Portfolio
-</footer>
-
+  <footer id="contact" class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h2>Contact</h2>
+        <a href="mailto:leducanh26102002@gmail.com">leducanh26102002@gmail.com</a>
+      </div>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 </body>
 </html>
