@@ -54,7 +54,8 @@ section, footer, .paper { scroll-margin-top: 1.25rem; }
 .profile-name { margin-top: 0.85rem; color: var(--ink); font-size: 1.3125rem; font-weight: 750; line-height: 1.25; }
 .affiliation { margin-top: 0.25rem; color: var(--muted); font-size: 1rem; }
 .profile-links { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.24rem; }
-.profile-links a { font-size: 1rem; font-weight: 600; }
+.profile-links a { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1rem; font-weight: 600; }
+.profile-icon { width: 1rem; height: 1rem; flex: none; color: var(--ink); fill: currentColor; }
 
 main { min-width: 0; }
 main section + section { margin-top: 2.2rem; }
@@ -68,10 +69,16 @@ main section + section { margin-top: 2.2rem; }
 .news-list time { align-self: baseline; color: var(--muted); font-size: 1rem; font-weight: 650; white-space: nowrap; }
 
 .contribution-note { margin-top: 0.65rem; color: var(--muted); font-size: 0.9375rem; }
-.paper { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); align-items: start; gap: 0.5rem 1.25rem; padding-block: 1rem; }
+.paper { display: grid; grid-template-columns: clamp(8.25rem, 17vw, 11.5rem) minmax(0, 1fr); align-items: start; gap: 0.65rem 1.25rem; padding-block: 1rem; }
 .paper + .paper { border-top: 1px solid var(--line); }
 .paper:target .paper-body { outline: 2px solid var(--line); outline-offset: 0.42rem; }
+.paper-preview { display: grid; width: min(100%, 14rem); gap: 0.35rem; margin: 0; }
+.paper-figure { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 0.35rem; }
+.paper-figure:hover { border-color: var(--accent); }
+.paper-figure img { display: block; width: 100%; height: auto; }
+.paper-image-note { display: block; margin-top: 0.2rem; color: var(--muted); font-size: 0.8125rem; }
 .venue {
+  display: block;
   width: fit-content;
   max-width: 100%;
   margin-top: 0.1rem;
