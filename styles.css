@@ -1,14 +1,15 @@
 :root {
   color-scheme: light;
-  --background: #fff;
-  --ink: #28343a;
-  --body: #404d54;
-  --muted: #58676f;
-  --accent: #216f86;
-  --accent-dark: #155369;
-  --tint: #e8f3f7;
-  --line: #e1e7ea;
-  --footer: #f5f7f8;
+  --background: #fbfcfe;
+  --surface: #fff;
+  --ink: #17243a;
+  --body: #354156;
+  --muted: #505e74;
+  --accent: #2453b3;
+  --accent-dark: #183f91;
+  --tint: #ebf2ff;
+  --line: #dce4f1;
+  --footer: #f3f6fc;
   --font: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -24,7 +25,7 @@ section, footer, .paper { scroll-margin-top: 1.25rem; }
 
 .skip-link { position: fixed; inset: 0.75rem auto auto 0.75rem; z-index: 1; padding: 0.6rem 1rem; background: var(--background); transform: translateY(-200%); }
 .skip-link:focus { transform: none; }
-.site-header { border-bottom: 1px solid var(--line); }
+.site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
 .header-content { min-height: 3.75rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.35rem 1.4rem; padding-block: 0.75rem; }
 .wordmark { color: var(--ink); font-weight: 750; }
 .header-content nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; }
@@ -51,13 +52,53 @@ section, footer, .paper { scroll-margin-top: 1.25rem; }
 }
 .profile-name { margin-top: 0.85rem; color: var(--ink); font-size: 1.25rem; font-weight: 750; line-height: 1.25; }
 .affiliation { margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
-.profile-links { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.24rem; }
+.profile-cv {
+  display: inline-block;
+  margin-top: 0.85rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 0.4rem;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.profile-cv:hover { background: var(--accent-dark); color: var(--surface); }
+.profile-links { margin: 0.75rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.24rem; }
 .profile-links a { font-size: 0.9375rem; font-weight: 600; }
 
 main { min-width: 0; }
 main section + section { margin-top: 2.2rem; }
 #about h1 { margin-bottom: 0.65rem; font-size: clamp(1.8rem, 4vw, 2.2rem); line-height: 1.2; letter-spacing: -0.025em; }
 #about p + p { margin-top: 0.65rem; }
+.featured { margin-block: 1.4rem; }
+.featured h2 { margin-bottom: 0.55rem; font-size: 1.0625rem; letter-spacing: -0.01em; }
+.featured-papers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.featured-paper {
+  display: grid;
+  align-content: start;
+  height: 100%;
+  gap: 0.16rem;
+  padding: 0.72rem 0.9rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.featured-paper .featured-venue { color: var(--accent-dark); font-size: 0.875rem; font-weight: 650; }
+.featured-paper strong { color: var(--accent); font-size: 1.125rem; }
+.featured-paper:hover { border-color: var(--accent); background: var(--tint); }
+.featured-paper:hover strong { text-decoration: underline; }
 .section-title { border-bottom: 1px solid var(--line); padding-bottom: 0.45rem; font-size: 1.375rem; line-height: 1.4; letter-spacing: -0.015em; }
 .news-list, .paper-list { margin: 0; padding: 0; list-style: none; }
 
@@ -112,7 +153,8 @@ main section + section { margin-top: 2.2rem; }
   .profile { display: flex; align-items: center; gap: 0.8rem 1rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
   .portrait { width: clamp(4.25rem, 19vw, 6rem); flex-shrink: 0; }
   .profile-name { margin-top: 0; }
-  .profile-links { display: flex; flex-wrap: wrap; gap: 0.15rem 0.85rem; margin-top: 0.35rem; }
+  .profile-cv { margin-top: 0.55rem; }
+  .profile-links { display: flex; flex-wrap: wrap; gap: 0.15rem 0.85rem; margin-top: 0.6rem; }
 }
 
 @media (max-width: 32rem) {
@@ -120,4 +162,8 @@ main section + section { margin-top: 2.2rem; }
   .header-content nav { gap: 0.25rem 0.95rem; }
   .news-list li { grid-template-columns: 5.35rem minmax(0, 1fr); }
   .paper { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 27rem) {
+  .featured-papers { grid-template-columns: minmax(0, 1fr); }
 }
