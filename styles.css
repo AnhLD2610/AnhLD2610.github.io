@@ -1,13 +1,12 @@
 :root {
   color-scheme: light;
   --background: #fbfcfe;
-  --surface: #fff;
   --ink: #17243a;
   --body: #354156;
   --muted: #505e74;
-  --accent: #2453b3;
-  --accent-dark: #183f91;
-  --tint: #ebf2ff;
+  --accent: #174bc3;
+  --accent-dark: #163b92;
+  --tint: #e4edff;
   --line: #dce4f1;
   --footer: #f3f6fc;
   --font: system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -25,11 +24,13 @@ section, footer, .paper { scroll-margin-top: 1.25rem; }
 
 .skip-link { position: fixed; inset: 0.75rem auto auto 0.75rem; z-index: 1; padding: 0.6rem 1rem; background: var(--background); transform: translateY(-200%); }
 .skip-link:focus { transform: none; }
-.site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
+.site-header { background: var(--accent-dark); }
 .header-content { min-height: 3.75rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.35rem 1.4rem; padding-block: 0.75rem; }
-.wordmark { color: var(--ink); font-weight: 750; }
+.wordmark { font-weight: 750; }
 .header-content nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; }
-.header-content nav a { color: var(--muted); font-size: 0.9375rem; }
+.header-content nav a { font-size: 0.9375rem; }
+.header-content a, .header-content a:hover { color: #fff; }
+.header-content a:focus-visible { outline-color: #fff; }
 .header-content a, .profile-links a { text-decoration: none; }
 .header-content a:hover, .profile-links a:hover { text-decoration: underline; }
 
@@ -60,6 +61,7 @@ main section + section { margin-top: 2.2rem; }
 #about h1 { margin-bottom: 0.65rem; font-size: clamp(1.8rem, 4vw, 2.2rem); line-height: 1.2; letter-spacing: -0.025em; }
 #about p + p { margin-top: 0.65rem; }
 .section-title { border-bottom: 1px solid var(--line); padding-bottom: 0.45rem; font-size: 1.375rem; line-height: 1.4; letter-spacing: -0.015em; }
+.layout .section-title { color: var(--accent-dark); }
 .news-list, .paper-list { margin: 0; padding: 0; list-style: none; }
 
 .news-list { padding-top: 0.6rem; }
