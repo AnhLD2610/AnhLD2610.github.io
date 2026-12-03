@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum vitae of Duc Anh Le at Qualcomm AI Research.">
+  <title>Duc Anh Le | Curriculum Vitae</title>
+  <link rel="canonical" href="https://anhld2610.github.io/cv.html">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cv { width: min(100% - 2.5rem, 44rem); margin: 2.25rem auto 3.5rem; }
+    .cv-toolbar, .cv-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
+    .cv-toolbar { justify-content: space-between; margin-bottom: 1.65rem; }
+    .cv h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.16; letter-spacing: -0.025em; }
+    .cv-affiliation { margin-top: 0.35rem; }
+    .cv-links { margin-top: 0.35rem; font-size: 0.9375rem; }
+    .cv > section { margin-top: 1.45rem; }
+    .cv h2 { margin-bottom: 0.4rem; }
+    .cv-bibliography { margin: 0.55rem 0 0; padding: 0; list-style: none; }
+    .cv-bibliography li { margin-bottom: 0.64rem; break-inside: avoid; }
+    .cv-bibliography cite { color: var(--muted); }
+    @page { size: A4; margin: 16mm 17mm; }
+    @media print {
+      body { font-size: 10.25pt; line-height: 1.42; }
+      .cv { width: auto; margin: 0; }
+      .cv-toolbar { display: none; }
+      .cv h1 { font-size: 23pt; }
+      .cv h2 { font-size: 13pt; }
+      .cv-links, .cv .contribution-note { font-size: 9.5pt; }
+      .cv > section { margin-top: 0.9rem; }
+      .cv-bibliography li { margin-bottom: 0.42rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="cv">
+    <nav class="cv-toolbar" aria-label="CV navigation">
+      <a href="./">Duc Anh Le’s homepage</a>
+      <a href="Duc-Anh-Le-CV.pdf" download>Download PDF</a>
+    </nav>
+
+    <header>
+      <h1>Duc Anh Le</h1>
+      <p class="cv-affiliation">Qualcomm AI Research</p>
+      <p class="cv-links">
+        <a href="mailto:leducanh26102002@gmail.com">leducanh26102002@gmail.com</a>
+        <a href="https://anhld2610.github.io/">Homepage</a>
+        <a href="https://scholar.google.com/citations?user=Z2tZ8roAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/AnhLD2610">GitHub</a>
+        <a href="https://www.linkedin.com/in/le-duc-anh-802645156/">LinkedIn</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="interests">
+      <h2 class="section-title" id="interests">Research interests</h2>
+      <p>Large language model reasoning, reinforcement learning, post-training, and test-time scaling.</p>
+    </section>
+
+    <section aria-labelledby="publications">
+      <h2 class="section-title" id="publications">Publications</h2>
+      <p class="contribution-note">* Equal contribution</p>
+      <ul class="cv-bibliography">
+        <li>
+          <a href="https://arxiv.org/abs/2605.11505"><strong>Selective Off-Policy Reference Tuning with Plan Guidance</strong></a><br>
+          <strong>Duc Anh Le</strong><sup>*</sup>, Tien-Phat Nguyen<sup>*</sup>, Thien Huu Nguyen, Linh Ngo Van, Trung Le.<br>
+          <cite>NeurIPS 2026.</cite>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1016/j.knosys.2026.116606"><strong>Discord: Enhancing knowledge distillation via cross-chain of thought and optimal transport alignment between models with different tokenizers</strong></a><br>
+          Nam Le Hai<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu, Linh Ngo Van.<br>
+          <cite>Knowledge-Based Systems</cite>, 351, 116606, 2026.
+        </li>
+        <li>
+          <a href="https://openreview.net/forum?id=XiIVpZvJ2L"><strong>Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling</strong></a><br>
+          Dao Tran<sup>*</sup>, <strong>Duc Anh Le</strong><sup>*</sup>, Tien Ngoc Luu, Quan Pham, Tung Pham, Hung H Bui.<br>
+          <cite>AI for Math Workshop, ICML 2026.</cite>
+        </li>
+        <li>
+          <a href="https://aclanthology.org/2025.naacl-long.123/"><strong>Enhancing Discriminative Representation in Similar Relation Clusters for Few-Shot Continual Relation Extraction</strong></a><br>
+          <strong>Duc Anh Le</strong><sup>*</sup>, Nam Le Hai<sup>*</sup>, Thanh Xuan Nguyen<sup>*</sup>, Linh Ngo Van, Diep Thi-Ngoc Nguyen, Sang Dinh, Thien Huu Nguyen.<br>
+          <cite>NAACL 2025.</cite>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1609/aaai.v39i24.34715"><strong>Few-Shot, No Problem: Descriptive Continual Relation Extraction</strong></a><br>
+          Nguyen Xuan Thanh<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Quyen Tran<sup>*</sup>, Thanh-Thien Le<sup>*</sup>, Linh Ngo Van, Thien Huu Nguyen.<br>
+          <cite>AAAI 2025.</cite>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="preprints">
+      <h2 class="section-title" id="preprints">Preprints</h2>
+      <ul class="cv-bibliography">
+        <li>
+          <a href="https://openreview.net/forum?id=YwzGGotBWD"><strong>Nash Credit Routing for Optimizing Responses Beyond GRPO</strong></a><br>
+          <strong>Duc Anh Le</strong><sup>*</sup>, Dao Tran<sup>*</sup>, Dinh Phung, Tung Pham.<br>
+          <cite>2026.</cite>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2502.16806"><strong>CoT2Align: Cross-Chain of Thought Distillation via Optimal Transport Alignment for Language Models with Different Tokenizers</strong></a><br>
+          <strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu<sup>*</sup>, Nam Le Hai<sup>*</sup>, Nguyen Thi Ngoc Diep, Linh Ngo Van, Trung Le, Thien Huu Nguyen.<br>
+          <cite>2025.</cite>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

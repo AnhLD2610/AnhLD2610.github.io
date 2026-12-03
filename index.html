@@ -18,6 +18,7 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
+        <a href="cv.html">CV</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -34,6 +35,7 @@
           <li><a href="https://scholar.google.com/citations?user=Z2tZ8roAAAAJ&amp;hl=en">Google Scholar</a></li>
           <li><a href="https://github.com/AnhLD2610">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/le-duc-anh-802645156/">LinkedIn</a></li>
+          <li><a href="cv.html">CV</a></li>
         </ul>
       </div>
     </aside>
@@ -41,8 +43,11 @@
     <main id="main">
       <section id="about" aria-labelledby="about-title">
         <h1 id="about-title">About me</h1>
-        <p>I’m Duc Anh Le, and I work at Qualcomm AI Research. I study how large language models can learn, reason, and adapt after initial training.</p>
-        <p>My research focuses on <strong>reinforcement learning</strong>, <strong>post-training</strong>, and <strong>test-time scaling</strong>. I’m interested in how models can explore more effectively during training and spend inference compute on the reasoning paths that matter.</p>
+        <p>I’m Duc Anh Le, and I work at Qualcomm AI Research. I study how large language models can learn, reason, and adapt after initial training. My research spans <strong>reinforcement learning</strong>, <strong>post-training</strong>, and <strong>test-time scaling</strong>.</p>
+        <p>In post-training, I’m interested in what a model can learn from problems it hasn’t solved. If every sampled answer is wrong, the final scores offer little guidance about which reasoning steps to change. In <a href="#sort">SORT</a>, my coauthors and I use a verified solution to identify which parts of a reasoning trace are most informative for training. I also study <a href="#nash">how to assign credit</a> when a model generates several successful responses and some use nearly the same approach.</p>
+        <p>At inference time, I’m interested in how a model can make better use of a fixed compute budget. In <a href="#backtracking">Beyond the Frontier</a>, we explore stochastic backtracking so a model can revisit promising intermediate steps it passed over earlier. I’m interested in when revisiting a partial solution helps and when the same compute would be better spent exploring a new one.</p>
+        <p>My earlier work includes <strong>few-shot continual relation extraction</strong> and <strong>knowledge distillation</strong> across models with different tokenizers. These projects explore how models can retain earlier knowledge as new examples arrive and how a smaller model can learn useful reasoning patterns from a larger one.</p>
+        <p>You can find my papers below and a publication list in my <a href="cv.html">CV</a>. If you’d like to discuss any of this work, feel free to <a href="mailto:leducanh26102002@gmail.com">email me</a>.</p>
       </section>
 
       <section id="news" aria-labelledby="news-title">
