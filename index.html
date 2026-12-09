@@ -16,6 +16,7 @@
       <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#publications">Publications</a>
+        <a href="#journals">Journals</a>
         <a href="cv.html">CV</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -81,26 +82,6 @@
               </div>
             </div>
           </li>
-          <li class="paper" id="discord">
-            <figure class="paper-preview">
-              <a class="paper-figure" href="figures/discord.webp" aria-label="Open the Discord concept diagram">
-                <img src="figures/discord.webp" width="840" height="365" loading="lazy" decoding="async" alt="Concept diagram showing reasoning alignment between teacher and student models.">
-              </a>
-              <figcaption class="paper-image-note">Concept diagram</figcaption>
-            </figure>
-            <div class="paper-body">
-              <details class="paper-summary">
-                <summary><h3 id="discord-title">Discord: Enhancing knowledge distillation via cross-chain of thought and optimal transport alignment between models with different tokenizers</h3></summary>
-                <p>Discord combines chain-of-thought distillation with optimal transport to transfer reasoning from a teacher model to a student model that uses a different tokenizer.</p>
-              </details>
-              <p class="authors">Nam Le Hai<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu, Linh Ngo Van</p>
-              <p class="publication-detail"><cite>Knowledge-Based Systems</cite>, 351, 116606</p>
-              <div class="paper-links">
-                <span class="venue">KBS 2026</span>
-                <a href="https://doi.org/10.1016/j.knosys.2026.116606" aria-describedby="discord-title">Journal article</a>
-              </div>
-            </div>
-          </li>
           <li class="paper" id="backtracking">
             <figure class="paper-preview">
               <a class="paper-figure" href="figures/backtracking.webp" aria-label="Open the stochastic backtracking figure">
@@ -161,6 +142,33 @@
         </ul>
       </section>
 
+      <section id="journals" aria-labelledby="journals-title">
+        <h2 id="journals-title" class="section-title">Journals</h2>
+        <ul class="paper-list">
+          <li class="paper" id="discord">
+            <figure class="paper-preview">
+              <a class="paper-figure" href="figures/cot2align.webp" aria-label="Open the CoT2Align preprint win-rate figure">
+                <img src="figures/cot2align.webp" width="840" height="365" loading="lazy" decoding="async" alt="Stacked bars showing CoT2Align wins, ties, and DSKD wins across four datasets.">
+              </a>
+              <figcaption class="paper-image-note">CoT2Align preprint figure</figcaption>
+            </figure>
+            <div class="paper-body">
+              <details class="paper-summary">
+                <summary><h3 id="discord-title">Discord: Enhancing knowledge distillation via cross-chain of thought and optimal transport alignment between models with different tokenizers</h3></summary>
+                <p>Discord combines chain-of-thought distillation with optimal transport to transfer reasoning from a teacher model to a student model that uses a different tokenizer.</p>
+              </details>
+              <p class="authors">Nam Le Hai<sup>*</sup>, <strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu, Linh Ngo Van</p>
+              <p class="publication-detail"><cite>Knowledge-Based Systems</cite>, 351, 116606, 2026</p>
+              <div class="paper-links">
+                <span class="venue">KBS 2026</span>
+                <a href="https://doi.org/10.1016/j.knosys.2026.116606" aria-describedby="discord-title">Journal article</a>
+                <a id="cot2align" href="https://arxiv.org/abs/2502.16806">CoT2Align preprint</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
       <section id="preprints" aria-labelledby="preprint-title">
         <h2 id="preprint-title" class="section-title">Preprints</h2>
         <ul class="paper-list">
@@ -180,24 +188,6 @@
               <div class="paper-links">
                 <span class="venue">2026</span>
                 <a href="https://openreview.net/forum?id=YwzGGotBWD" aria-describedby="nash-title">OpenReview</a>
-              </div>
-            </div>
-          </li>
-          <li class="paper" id="cot2align">
-            <figure class="paper-preview">
-              <a class="paper-figure" href="figures/cot2align.webp" aria-label="Open the CoT2Align win-rate figure">
-                <img src="figures/cot2align.webp" width="840" height="365" loading="lazy" decoding="async" alt="Stacked bars showing CoT2Align wins, ties, and DSKD wins across four datasets.">
-              </a>
-            </figure>
-            <div class="paper-body">
-              <details class="paper-summary">
-                <summary><h3 id="cot2align-title">CoT2Align: Cross-Chain of Thought Distillation via Optimal Transport Alignment for Language Models with Different Tokenizers</h3></summary>
-                <p>CoT2Align aligns reasoning traces and intermediate representations across sequences and model layers. This lets a smaller language model learn from a teacher even when their tokenizers differ.</p>
-              </details>
-              <p class="authors"><strong>Anh Duc Le</strong><sup>*</sup>, Tu Vu<sup>*</sup>, Nam Le Hai<sup>*</sup>, Nguyen Thi Ngoc Diep, Linh Ngo Van, Trung Le, Thien Huu Nguyen</p>
-              <div class="paper-links">
-                <span class="venue">2025</span>
-                <a href="https://arxiv.org/abs/2502.16806" aria-describedby="cot2align-title">arXiv</a>
               </div>
             </div>
           </li>
