@@ -61,7 +61,7 @@ section, footer, .paper { scroll-margin-top: 1.25rem; }
 
 main { min-width: 0; }
 main section + section { margin-top: 2.2rem; }
-#about p + p, #research p + p { margin-top: 0.65rem; }
+#about p + p { margin-top: 0.65rem; }
 .section-title { border-bottom: 1px solid var(--line); padding-bottom: 0.45rem; font-size: 1.5rem; line-height: 1.4; }
 .layout .section-title {
   display: flex;
